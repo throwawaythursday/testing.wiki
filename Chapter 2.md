@@ -1,12 +1,10 @@
-#  Chapter 2
 
-
-## Let's go
+# Let's go
 
 some text here
 
 
-## And also:
+# And also:
 
 some text
 
